@@ -26,12 +26,12 @@ class AccountLoginViewModel: ObservableObject {
 	
 	@Published var username: String = ""
 	@Published var passwd: String = ""
-	@Published var domain: String = "sip.linphone.org"
+	@Published var domain: String = "fusion.medievalsnail.systems"
 	@Published var displayName: String = ""
 	@Published var transportType: String = "TLS"
 	@Published var authId: String = ""
 	@Published var sipProxyUrl: String = ""
-	@Published var outboundProxy: String = ""
+	@Published var outboundProxy: String = "sip.medievalsnail.systems"
 	
 	private var mCoreDelegate: CoreDelegate!
 	
@@ -198,10 +198,10 @@ class AccountLoginViewModel: ObservableObject {
 				core.defaultAccount = account
 				
 				DispatchQueue.main.async {
-					self.domain = "sip.linphone.org"
+					self.domain = "fusion.medievalsnail.systems"
 					self.transportType = "TLS"
 					self.authId = ""
-					self.outboundProxy = ""
+					self.outboundProxy = "sip.medievalsnail.systems"
 				}
 				
 			} catch { NSLog(error.localizedDescription) }
